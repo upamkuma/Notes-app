@@ -1,50 +1,118 @@
-# Welcome to your Expo app 👋
+# 📒 Notes App (React Native + Expo)
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A simple **Notes Application** built using **React Native and Expo Router**.
+This app allows users to **sign up, log in, create notes, view notes, delete notes, and view their profile**.
 
-## Get started
+The goal of this project is to demonstrate **basic mobile app development using React Native with authentication and state management**.
 
-1. Install dependencies
+---
 
-   ```bash
-   npm install
-   ```
+## 🚀 Features
 
-2. Start the app
+* 🔐 User Signup
+* 🔑 User Login
+* 📝 Create Notes
+* 📖 View Notes
+* ❌ Delete Notes
+* 👤 View User Profile
+* 🚪 Logout
 
-   ```bash
-   npx expo start
-   ```
+---
 
-In the output, you'll find options to open the app in a
+## 🛠 Technologies Used
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+* React Native
+* Expo
+* Expo Router
+* Context API
+* JavaScript
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+---
 
-## Get a fresh project
+## 📂 Project Structure
 
-When you're ready, run:
-
-```bash
-npm run reset-project
+```
+notes-app
+│
+├── app
+│   ├── _layout.tsx
+│   │
+│   ├── (tabs)
+│   │   ├── _layout.tsx
+│   │   ├── index.tsx
+│   │   ├── create.tsx
+│   │   └── profile.tsx
+│   │
+│   └── auth
+│       ├── login.tsx
+│       └── signup.tsx
+│
+├── context
+│   └── AuthContext.js
+│
+├── components
+│
+├── package.json
+└── README.md
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-## Learn more
+## ⚙️ Installation
 
-To learn more about developing your project with Expo, look at the following resources:
+### 1️⃣ Clone the repository
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```
+git clone https://github.com/upamkuma/Notes-app.git
+```
 
-## Join the community
+### 2️⃣ Navigate to the project folder
 
-Join our community of developers creating universal apps.
+```
+cd Notes-app
+```
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+### 3️⃣ Install dependencies
+
+```
+npm install
+```
+
+### 4️⃣ Start the application
+
+```
+npm start
+```
+
+---
+
+## ▶️ Running the App
+
+After starting the project:
+
+* Press **w** → Open Web Version
+* Press **a** → Open Android Emulator
+* Scan **QR code** → Run on Expo Go Mobile App
+
+---
+
+## 🔮 Future Improvements
+
+* Save notes using **AsyncStorage**
+* Add **Edit Note feature**
+* Improve **UI Design**
+* Add **Search functionality**
+* Add **Dark Mode**
+
+---
+
+## 👨‍💻 Author
+
+**Upam Kumar**
+
+GitHub:
+https://github.com/upamkuma
+
+---
+
+⭐ If you like this project, feel free to **star the repository**!
